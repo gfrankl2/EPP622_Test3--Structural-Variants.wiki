@@ -13,7 +13,7 @@ Next, we must access the raw data within the Sphinx server. We can do this throu
 Microcitrus australasica Scaffold 4 reference genome: 
 ```
 ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/citrus_test2/Maustralasica_genome.4.fasta
-
+```
 PacBio HiFi reads: 
 ```
 /pickett_shared/teaching/EPP622_Fall2022/raw_data/citrus_test2/microcitrus_australasica_pacbio.4.fastq
