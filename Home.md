@@ -16,8 +16,8 @@ ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/citrus_test2/Maustralasi
 ```
 PacBio HiFi reads: 
 ```
-/pickett_shared/teaching/EPP622_Fall2022/raw_data/citrus_test2/microcitrus_australasica_pacbio.4.fastq
+ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/citrus_test2/microcitrus_australasica_pacbio.4.fastq
 ```
 Nanopore reads:
 ```
-/pickett_shared/teaching/EPP622_Fall2022/raw_data/citrus_test2/microcitrus_australasica_nanopore.4.fastq
+ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/citrus_test2/microcitrus_australasica_nanopore.4.fastq
