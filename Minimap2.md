@@ -35,4 +35,44 @@ samtools view -b -@ map-hifi.sam  > map-hifi.bam
 samtools sort -@ map-hifi.bam -o map-hifi.sorted.bam
 ```
 This produced the `sorted.bam` file for our pacbio reads. Before we move forward, let's `ls -lh` and ensure the `map-hifi.sorted.bam` file looks good. 
+
 Next, we need to follow the same steps to produce the `sorted.bam` file 
+```
+samtools view -b -@ 2 nanopore.sam > nanopore.bam
+
+samtools sort -@ 2 nanopore.bam -o nanopore.sorted.bam
+```
+Like before, check the `nanopore.sorted.bam` file before we proceed.
+
+Now that we have the `sorted.bam` files we can use the `sniffles` function to create `.vcf` files for both of the reads. 
+
+# 3. Sniffles 
+The `sniffles` function will use the `sorted.bam` files produced by `samtools` to produce a `.vcf` file. We can then use the `.vcf` files to find the exact amount of each variant in our reads. 
+
+```
+conda activate sniffles
+
+sniffles --input map-hifi.sorted.bam --vcf map-hifi.vcf -t 2
+
+sniffles --input nanopore.sorted.bam --vcf nanopore.vcf -t 2
+
+conda deactivate
+```
+Like always, `ls -lh` to ensure our `.vcf` are correct.
+
+# 4. Finding Structural Variants 
+
+The steps above have allowed us to get our reads in a format where we can find the number of each type of structural variant. We will use the `grep` function to pull out each type of data from the `.vcf` files.
+```
+grep -c '<DEL>' *map-hifi.vcf -2000
+grep -c '<DUP>' *map-hifi.vcf -30
+grep -c '<INS>' *map-hifi.vcf -19
+grep -c '<INV>' *map-hifi.vcf -126
+grep -c '<BND>' *map-hifi.vcf -0
+
+grep -c '<DEL>' *nanopore.vcf -1781
+grep -c '<DUP>' *nanopore.vcf -10
+grep -c '<INS>' *nanopore.vcf -17
+grep -c '<INV>' *nanopore.vcf -62
+grep -c '<BND>' *nanopore.vcf -0
+```
