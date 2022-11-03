@@ -76,3 +76,4 @@ grep -c '<INS>' *nanopore.vcf -17
 grep -c '<INV>' *nanopore.vcf -62
 grep -c '<BND>' *nanopore.vcf -0
 ```
+Now that we have information on each type of variant for our two reads, we can use IGV to visualize our data. This is an important step in comparing the data we received to what we expect to see. 
