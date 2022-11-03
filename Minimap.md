@@ -1,4 +1,4 @@
-# 1. Running minimap2
+# 1. Running minimap
 
 Now that we have our test directory and files completed, we can begin running minimap2 on our samples.
 
