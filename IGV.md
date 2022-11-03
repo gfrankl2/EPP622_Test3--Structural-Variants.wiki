@@ -4,8 +4,13 @@ In order to visualize our reads and reference genome in IGV, we need to secure c
 
 ```
 scp gfrankl2@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis_test3/gfrankl2/*.sorted.bam .
+
 scp gfrankl2@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis_test3/gfrankl2/*.sorted.bam.bai .
+
 scp gfrankl2@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis_test3/gfrankl2/*.vcf .
+
 scp gfrankl2@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis_test3/gfrankl2/*.fasta .
 ```
 Now, open the downloads folder on your computer and check for the files we downloaded. 
+
+# 2. Visualization with IGV
