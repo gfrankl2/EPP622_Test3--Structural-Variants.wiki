@@ -22,3 +22,4 @@ Next, we need to run minimap on our pacbio and nanopore reads.
         Maustralasica_genome.4.fasta \
 	microcitrus_australasica_nanopore.4.fastq 
 ```
+The output from running minimap should be `.sam` files. Let's `ls -lh` to ensure both `.sam` files were produced properly. 
